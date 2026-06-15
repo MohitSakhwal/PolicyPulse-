@@ -1,0 +1,26 @@
+# PolicyPulse — Python dependencies
+# Pinned to minor versions for reproducibility.
+# Run: pip install -r requirements.txt
+
+# Core LangChain stack
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<0.4.0
+langchain-community>=0.3.0,<0.4.0
+langchain-openai>=0.2.0,<0.3.0
+langchain-chroma>=0.1.4,<0.2.0
+
+# Vector store
+chromadb>=0.5.0,<0.6.0
+
+# LLM / Embedding provider
+openai>=1.40.0,<2.0.0
+
+# Document loaders
+pypdf>=4.0.0,<5.0.0          # PDF support
+unstructured>=0.14.0,<0.16.0  # DOCX support
+
+# Frontend
+streamlit>=1.36.0,<2.0.0
+
+# Utilities
+python-dotenv>=1.0.0,<2.0.0  # .env file support for local dev
